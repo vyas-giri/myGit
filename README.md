@@ -14,6 +14,10 @@ A simplified implementation of Git's core functionality, built to understand how
 - **Checkout**: Restore files from commits
 - **Ignore Files**: Support for .gitignore patterns
 
+## Initial Commit Created with MyGit
+
+![Initial commit created using mygit](https://github.com/user-attachments/assets/c65651d1-bf62-427d-8578-cd6b7488638f)
+
 ## Installation
 
 ### Linux/macOS
