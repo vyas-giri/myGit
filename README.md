@@ -256,5 +256,6 @@ This implementation follows Git's internals closely. To learn more:
 - [Git Index Format](https://github.com/git/git/blob/master/Documentation/technical/index-format.txt)
 
 ## Author
+vyas-giri
 
 Built to understand Git internals from scratch.
